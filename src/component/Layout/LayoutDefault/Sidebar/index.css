@@ -1,0 +1,34 @@
+ul {
+  list-style: none;
+  padding: 20px 10px;
+  margin: 110px 60px;
+  gap: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: 40px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  width: 500px;
+}
+
+ul a {
+  text-decoration: none !important;
+  color: #E0E0E0;        
+  font-weight: 600;        
+  padding: 12px 0;
+  transition: all 0.3s ease;
+  letter-spacing: 1px;
+}
+
+ul a:visited {
+  color: #E0E0E0; 
+}
+
+ul a:hover {
+  color: #00ADB5;            
+  transform: translateX(6px);
+  text-shadow: 0px 0px 4px rgba(0, 173, 181, 0.6); 
+}
+.size{
+  width: 400px;
+}
