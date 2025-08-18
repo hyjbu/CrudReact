@@ -10,11 +10,16 @@ function Home() {
   const [selectedUserId, setSelectedUserId] = useState(null);
 
   useEffect(() => {
-    const localData = localStorage.getItem("object");
-    if (localData) {
-      setData(JSON.parse(localData));
-    } else {
-      fetch("/data/data.json")
+    // const localData = localStorage.getItem("object");
+    // if (localData) {
+    //   setData(JSON.parse(localData));
+    // } else {
+    async function getData() {
+      let a = new Promise((resolve) => {
+        resolve("/data/data.json");
+      });
+      let b = await a;
+      fetch(b)
         .then((res) => res.json())
         .then((res2) => {
           localStorage.setItem("object", JSON.stringify(res2));
@@ -22,6 +27,7 @@ function Home() {
         })
         .catch((err) => console.log("error", err));
     }
+    getData();
   }, []);
 
   const handleDelete = (id) => {
