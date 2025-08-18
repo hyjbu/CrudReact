@@ -9,7 +9,7 @@ function Update({ id, isModalOpen1, setIsModalOpen1, onSuccess1 }) {
     const users = JSON.parse(localStorage.getItem("object")) || [];
     const user = users.find(u => u.id === parseInt(id));
     if (user) {
-      setUserData(user);
+      setUserData(user); 
     }
   }, [id]); 
 
